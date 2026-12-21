@@ -27,6 +27,7 @@
 | [DeepL Write](https://www.deepl.com/write) | AI 写作辅助工具，提供语法和风格建议。 |
 | [QuillBot](https://quillbot.com) | AI 改写和总结工具，帮助提升写作效率。 |
 | [Scribbr](https://www.scribbr.com) | AI 论文校对和引用生成工具，适合学术写作。 |
+| [ReMynd](https://remyndai.com) | 为你的 Mac 和 AI Agent 打造的本地照相记忆桌面应用。 |
 
 ---
 
